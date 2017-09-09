@@ -15,4 +15,4 @@ Descriptions are pretty much all the information we get to use for the developme
 
 One of the things that should go in the description is the "user story". A user story is structured as follows. 
 
-_As a (type of user), I want (some goal) so that (some reason) _
+**As a (type of user), I want (some goal) so that (some reason)**
