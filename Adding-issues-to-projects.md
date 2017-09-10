@@ -1,8 +1,8 @@
 Ultimately, our issues should be added to projects with a specific milestone attached and an appropriate label. We will discuss how to do the 3 things necessary to add an issue to a project. 
 
 1. How to create an issue. 
-2. How to form the issue. 
-3. How to add it to the project. 
+2. How to format the issue. 
+3. How to add it to a project. 
 
 ## How to create an "Issue" 
 
