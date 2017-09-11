@@ -2,29 +2,29 @@
 
 1. Make sure you have git installed. Run this command:
 
-        `git --version`
+        git --version
 
     If you get a message saying that the 'git' command is recognized then use these steps
     to install Git. 
 
 2. Make sure you have node.js installed. Run this command: 
 
-        `node -v`
+        node -v
 
     If you get a message saying that the 'node' command is recognized then use these steps
     to install node.js: 
 
     Run apt-get update:
 
-        `sudo apt-get update`
+        sudo apt-get update
 
     Install build-essentials:
 
-        `sudo apt-get install build-essential libssl-dev`
+        sudo apt-get install build-essential libssl-dev
 
     Download the nvm installation script from the project's GitHub page:
 
-        `curl https://raw.githubusercontent.com/creationix/nvm/master/install.sh | sh`
+        curl https://raw.githubusercontent.com/creationix/nvm/master/install.sh | sh
 
     This will download the script and execute it. It will install into a subdirectory of your home directory at 
     ~/.nvm. It also adds the essential lines to your ~/.profile file to use the file with bash.
