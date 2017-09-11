@@ -3,7 +3,7 @@
 
 ---
 
-### 1. Make sure you have git installed. Run this command:
+1. Make sure you have git installed. Run this command:
 
         git --version
 
@@ -12,7 +12,7 @@
 
 ---
 
-### 2. Make sure you have node.js installed. Run this command: 
+2. Make sure you have node.js installed. Run this command: 
 
         node -v
 
@@ -67,7 +67,7 @@
 
 ---
 
-### 3. Install Angular JS Command Line Interface (CLI)
+3. Install Angular JS Command Line Interface (CLI)
 
     Check if you have Angular CLI already installed:
 
@@ -79,7 +79,7 @@
 
 ---
 
-### 4. Clone the aptitude-pt repository, branch, and test locally!!!
+4. Clone the aptitude-pt repository, branch, and test locally!!!
 
     Clone the master branch: 
 
