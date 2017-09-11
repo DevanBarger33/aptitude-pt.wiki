@@ -1,5 +1,6 @@
-# Development Environment Instructions
+## How to set up your dev environment
 
+_This is a comprehensive list of steps needed to setup your development environment to run a local version of the aptitude website. Since we are using angular JS, there are some special instructions for installing the angular cli so we can run the app. If anything is missing or out of date, feel free to submit an issue tagging me as the assignee._
 
 ---
 
