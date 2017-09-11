@@ -4,5 +4,7 @@
 
     `git --version`
 
-2. 
+2. Make sure you have node.js installed. Run this command: 
+
+    `node -v`
 
