@@ -22,8 +22,6 @@
 
         `sudo apt-get install build-essential libssl-dev`
 
-    Download and install the installation script:
-
     Download the nvm installation script from the project's GitHub page:
 
         `curl https://raw.githubusercontent.com/creationix/nvm/master/install.sh | sh`
