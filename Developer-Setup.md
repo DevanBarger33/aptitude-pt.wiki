@@ -11,8 +11,8 @@
 
         node -v
 
-    If you get a message saying that the 'node' command is recognized then use these steps
-    to install node.js: 
+    If your node version is less than 6.09 or you get a message saying that the 'node' command is not recognized, 
+    use these steps to install node.js: 
 
     Run apt-get update:
 
