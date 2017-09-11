@@ -2,14 +2,14 @@
 
 1. Make sure you have git installed. Run this command:
 
-    `git --version`
+        `git --version`
 
     If you get a message saying that the 'git' command is recognized then use these steps
     to install Git. 
 
 2. Make sure you have node.js installed. Run this command: 
 
-    `node -v`
+        `node -v`
 
     If you get a message saying that the 'node' command is recognized then use these steps
     to install node.js: 
