@@ -2,7 +2,7 @@
 
 1. Make sure you have git installed. Run this command:
 
-`git -v`
+    `git --version`
 
 2. 
 
