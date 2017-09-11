@@ -7,7 +7,7 @@
 
         git --version
 
-    If you get a message saying that the 'git' command is recognized then use these steps
+    If you get a message saying that the 'git' command is not recognized then use these steps
     to install Git. 
 
 ---
@@ -16,7 +16,7 @@
 
         node -v
 
-    If you get a message saying that the 'node' command is recognized then use these steps
+    If your version of node.js is less than 6.09 of if you get a message saying that the 'node' command is not recognized then use these steps
     to install node.js: 
 
     Run apt-get update:
