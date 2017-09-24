@@ -23,8 +23,10 @@ _This is a comprehensive list of steps needed to setup your development environm
     Run apt-get update:
 
         sudo apt-get update
+
     Note: For MAC users:
-        sudo brew update
+
+        brew update
 
     Install build-essentials:
 
