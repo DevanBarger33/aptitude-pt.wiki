@@ -102,6 +102,10 @@ _This is a comprehensive list of steps needed to setup your development environm
 
         ng serve
 
+    **If you are using Cloud 9** for development then you need to run this command instead of ng serve: 
+
+        ng serve -host 0.0.0.0 --disableHostCheck
+
     
 
 
