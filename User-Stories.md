@@ -1,12 +1,38 @@
-## User Storys
+# Business owner
+- New office photographs
+- Finalize draft of services page content 
+- New office staff photos (Chrissy, Rhonda, Cyndi) 
 
-* Redesign the navigation bar
-* Add a carousel to the home page instead of the promo video
-* Create a call to action on the homepage to make an appointment
-* Redesign the footer
-* Create a new Youtube videos page
-* Redesign FAQ page
-* Fix the Youtube links
-* Redesign the about page
-* Redesign the new patient page (and possibly change the name)
-* Redesign the contact us page (and possible change the name) 
+# Developers/Creators
+## Home
+- Crop carousel from homepage mockup: attach to change ticket
+- Crop contact us section from homepage mockup: attach to change ticket
+- Design review section for the homepage
+- Review reviews content
+- Design graphics for Carousel items (what should those items be?)
+- Design graphics for We listen, We solve, We teach
+## Navigation
+- Review navigation order
+- Crop navbar from homepage mockup: attach to related change ticket
+## Footer
+- Review footer content
+- Crop footer from homepage mockup: attach to change ticket
+## About
+- Create about mockup 
+## Patient
+- Create patient mockup 
+## Blog
+- Create blog mockup
+- Create blogger API endpoints
+# Videos
+- Create video page mockup
+# Services
+- Create services mockup 
+# Careers
+- Review careers page
+#Misc.
+- Review website content with Business owner
+- update site map
+- Approve logo
+- Review search functionality (nice to have)
+- Review/Create contact us mockup
