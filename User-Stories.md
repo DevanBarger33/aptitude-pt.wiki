@@ -16,29 +16,38 @@ The items in this list are only **enhancements**. If a "bug" is found then an is
 - [x] Crop carousel from homepage mockup: attach to change ticket
 - [x] Crop contact us section from homepage mockup: attach to change ticket
 - [x] Crop navigation bar section of the main mockup: attack to change ticket
-- [ ] Design review section for the homepage
-- [ ] Review reviews content
-- [ ] Design graphics for Carousel items (what should those items be?)
-- [ ] Design graphics for We listen, We solve, We teach
+- [x] Design review section for the homepage
+- [x] Design graphics for Carousel items 
+- [x] what should be placed in the carousel on the home view?
+- [x] Design graphics for We listen, We solve, We Teach
+- [x] Create Carousel for homepage
 ## Navigation
-- [ ] Review navigation order
-- [ ] Crop navbar from homepage mockup: attach to related change ticket
+- [x] Review navigation links order
+- [x] Crop navbar from homepage mockup: attach to related change ticket
+- [x] Create new navigation bar
 ## Footer
 - [x] Review footer content
-- [ ] Crop footer from homepage mockup: attach to change ticket
+- [x] Crop footer from homepage mockup: attach to change ticket
+- [x] Create new footer
 ## About
-- [ ] Create about mockup 
+- [x] Create about mockup 
+- [x] Create about view
 ## Patient
-- [ ] Create patient mockup 
+- [x] Create patient mockup 
+- [x] Create patient view
 ## Blog
-- [ ] Create blog mockup
-- [ ] Create blogger API endpoints
-# Videos
+- [x] Create blog mockup
+- [x] Create blogger API endpoints
+- [x] Create blog view
+## Videos
 - [x] Create video page mockup
-# Services
-- [x] Creat services mockup 
-# Careers
+- [ ] Create video view
+## Services
+- [x] Create services mockup 
+- [ ] Create services veiw
+## Careers
 - [ ] Review careers page
+- [ ] Create careers view
 #Misc.
 - [x] Review website content with Business owner
 - [ ] update site map
