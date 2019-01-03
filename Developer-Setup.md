@@ -11,6 +11,8 @@ _This is a comprehensive list of steps needed to setup your development environm
     If you get a message saying that the 'git' command is not recognized then use these steps
     to install Git. 
 
+STEPS NEEDED ON HOW TO INSTALL GIT.
+
 ---
 
 2. Make sure you have node.js installed. Run this command: 
